@@ -23,7 +23,7 @@ A cross-platform .NET demonstration system with Endpoint Domino24 connecting mod
 
 ## ⚙️ TinyCLR drivers / Endpoint drivers
 
-Drivers are organized by category under `ImplicateX.TinyCLR.Drivers`. Choose a category to find a repository:
+Drivers are organized by category under `HomeLabsOne.TinyCLR.Drivers` and `HomeLabsOne.Endpoint.Drivers`. Choose a category to find a repository:
 
 **🔌 [Adapter](#adapter)** · **🔀 [Decoder](#decoder)** · **🖥️ [Display](#display)** · **📦 [Expander](#expander)** · **💾 [Memory](#memory)** · **📻 [Tuner](#tuner)**
 

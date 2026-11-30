@@ -33,7 +33,7 @@ Drivers are organized by category under `ImplicateX.TinyCLR.Drivers`. Choose a c
 ---
 ### 🔀 Decoder
 
-- **IR** · [BDD](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.IR.BDD)
+- **IR** · [BDD](https://github.com/HomeLabsOne/HomeLabsOne.TinyCLR.Drivers.Decoder.IR.BDD)
 - [Ls7366](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.Ls7366)
 - [Vs1053](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.Vs1053)
 ---

@@ -17,11 +17,11 @@ A C# and TinyCLR embedded audio platform combining FM radio, web radio and USB a
 
 ### 🧮 [AluLab](https://github.com/HomeLabsOne/AluLab)
 
-A cross-platform .NET demonstration system connecting modern software to a real 74181 arithmetic logic unit.
+A cross-platform .NET demonstration system with Endpoint Domino24 connecting modern software to a real 74181 arithmetic logic unit.
 
 ---
 
-## ⚙️ TinyCLR drivers
+## ⚙️ TinyCLR drivers / Endpoint drivers
 
 Drivers are organized by category under `ImplicateX.TinyCLR.Drivers`. Choose a category to find a repository:
 

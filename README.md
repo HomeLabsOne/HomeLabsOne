@@ -5,7 +5,7 @@
 Explore applications that bring software and electronics together, or find a TinyCLR driver for your next project.<br/>
 The former ImplicateX repositories have been migrated to this HomeLabsOne site.
 
-**[Applications](#-applications)** · **[TinyCLR drivers](#-tinyclr-drivers)** · **[All repositories](https://github.com/HomeLabsOne?tab=repositories)**
+**[Applications](#-applications)** · **[TinyCLR drivers](#-tinyclr-drivers)** · **[Endpoint drivers](#-endpoint-drivers)** · **[All repositories](https://github.com/HomeLabsOne?tab=repositories)**
 
 ---
 

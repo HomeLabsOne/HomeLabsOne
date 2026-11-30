@@ -55,4 +55,4 @@ Drivers are organized by category under `ImplicateX.TinyCLR.Drivers`. Choose a c
 
 - [Tef668x](https://github.com/HomeLabsOne/HomeLabsOne.TinyCLR.Drivers.Tuner.Tef668x)
 
-The collection is growing: [search all TinyCLR driver repositories](https://github.com/search?q=user%3AHomeLabs.One%20HomeLabsOne.TinyCLR.Drivers%20in%3Aname&type=repositories).
+The collection is growing: [search all TinyCLR driver repositories](https://github.com/search?q=user%3AHomeLabsOne%20HomeLabsOne.TinyCLR.Drivers%20in%3Aname&type=repositories).

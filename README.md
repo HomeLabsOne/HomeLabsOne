@@ -44,7 +44,7 @@ Drivers are organized by category under `HomeLabsOne.TinyCLR.Drivers` and `HomeL
 ---
 ### 📦 Expander
 
-- [Mcp23017](https://github.com/HomeLabsOne/HomeLabsOne.TinyCLR.Drivers.Expander.Mcp23017)
+- [Mcp23x17](https://github.com/HomeLabsOne/HomeLabsOne.TinyCLR.Drivers.Expander.Mcp23x17)
 ---
 ### 💾 Memory
 

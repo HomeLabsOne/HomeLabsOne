@@ -25,7 +25,7 @@ A cross-platform .NET demonstration system with Endpoint Domino24 connecting mod
 
 Drivers are organized by category under `HomeLabsOne.TinyCLR.Drivers` and `HomeLabsOne.Endpoint.Drivers`. Choose a category to find a repository:
 
-**🔌 [Adapter](#adapter)** · **🔀 [Decoder](#decoder)** · **🖥️ [Display](#display)** · **📦 [Expander](#expander)** · **💾 [Memory](#memory)** · **📻 [Tuner](#tuner)** . **🕒 [RTC](#rtc)**
+**🔌 [Adapter](#adapter)** · **🔀 [Decoder](#decoder)** · **🖥️ [Display](#display)** · **📦 [Expander](#expander)** · **💾 [Memory](#memory)** · **📻 [Tuner](#Tuner)** . **🕒 [RTC](#rtc)**
 
 ### 🔌 Adapter
 
@@ -51,7 +51,7 @@ Drivers are organized by category under `HomeLabsOne.TinyCLR.Drivers` and `HomeL
 - [At24c256](https://github.com/HomeLabsOne/HomeLabsOne.TinyCLR.Drivers.Memory.At24c256)
 - [Mb85Rc256v](https://github.com/HomeLabsOne/HomeLabsOne.TinyCLR.Drivers.Memory.Mb85Rc256v)
 ---
-### 📻 Tuner [#tuner]
+### 📻 Tuner
 
 - [Tef668x](https://github.com/HomeLabsOne/HomeLabsOne.TinyCLR.Drivers.Tuner.Tef668x)
 ---

@@ -57,4 +57,6 @@ Drivers are organized by category under `HomeLabsOne.TinyCLR.Drivers` and `HomeL
 ---
 ### 🕒 RTC
 
+- [Rv3028c7](https://github.com/HomeLabsOne/HomeLabsOne.TinyCLR.Drivers.Rtc.Rv3028c7)
+
 The collection is growing: [search all TinyCLR driver repositories](https://github.com/search?q=user%3AHomeLabsOne%20HomeLabsOne.TinyCLR.Drivers%20in%3Aname&type=repositories).

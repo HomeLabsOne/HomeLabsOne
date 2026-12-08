@@ -5,7 +5,7 @@
 Explore applications that bring software and electronics together, or find a TinyCLR driver for your next project.<br/>
 The former ImplicateX repositories have been migrated to this HomeLabsOne site.
 
-**[Applications](#-applications)** · **[TinyCLR drivers](#-tinyclr-drivers)** · **[Endpoint drivers](#-endpoint-drivers)** · **[All repositories](https://github.com/HomeLabsOne?tab=repositories)**
+**[Applications](#-applications)** · **[TinyCLR drivers](#%EF%B8%8F-tinyclr-drivers--endpoint-drivers)** · **[Endpoint drivers](#%EF%B8%8F-tinyclr-drivers--endpoint-drivers)** · **[All repositories](https://github.com/HomeLabsOne?tab=repositories)**
 
 ---
 
@@ -25,7 +25,7 @@ A cross-platform .NET demonstration system with Endpoint Domino24 connecting mod
 
 Drivers are organized by category under `HomeLabsOne.TinyCLR.Drivers` and `HomeLabsOne.Endpoint.Drivers`. Choose a category to find a repository:
 
-**🔌 [Adapter](#adapter)** · **🔀 [Decoder](#decoder)** · **🖥️ [Display](#display)** · **📦 [Expander](#expander)** · **💾 [Memory](#memory)** · **📻 [Tuner](#Tuner)** . **🕒 [RTC](#rtc)**
+**🔌 [Adapter](#-adapter)** · **🔀 [Decoder](#-decoder)** · **🖥️ [Display](#%EF%B8%8F-display)** · **📦 [Expander](#-expander)** · **💾 [Memory](#-memory)** · **📻 [Tuner](#-tuner)** · **🕒 [RTC](#-rtc)**
 
 ### 🔌 Adapter
 
